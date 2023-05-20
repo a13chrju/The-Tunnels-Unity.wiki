@@ -1,5 +1,5 @@
 Welcome to the The-Tunnels-Unity wiki!
 
-![My game youtube](https://www.youtube.com/watch?v=cCwxhjdz_nU)
+![Youtube Unity game preview](https://img.youtube.com/vi/cCwxhjdz_nU/maxresdefault.jpg)
 
 [Preview Video](https://www.youtube.com/watch?v=cCwxhjdz_nU)
